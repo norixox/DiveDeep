@@ -5,3 +5,84 @@
 .Overtitle{
     text-align: center;
 }
+
+.footer-black {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+
+.Home{
+    box-sizing: border-box;
+    text-align: center;
+    margin: 20px auto;
+    object-fit: contain;
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+
+}
+
+
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+   justify-content: space-around;
+    background-color: #333;
+    
+    align-content: horizontal;
+    display: flex;
+    
+
+}
+ul li a{
+    flex:1;                /* Each link takes equal space */
+}
+ul li a {
+  display: block;             /* Make links fill the entire li */
+  text-align: center;         /* Center text inside */
+  padding: 14px 0;            /* Add vertical padding */
+  background-color: #333;     /* Dark background */
+  color: white;               /* White text */
+  text-decoration: none;      /* Remove underline */
+  transition: background-color 0.3s; /* Smooth transition */
+}
+.site-container {
+    background-color: #888;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 1200px;
+    display: grid;
+   
+    grid-gap: 20px;
+    margin: 0 auto  /* Center the container */;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    justify-content: space-between;
+   
+}
+
+
+.product-grid img {
+    width: 250px;             /* Image fills grid cell */
+    height: 250px;            /* Maintain aspect ratio */
+    border: 2px solid #000; /* Optional border */
+    border-radius: 8px;      /* Rounded corners for a menu style */
+    cursor: pointer;         /* Pointer to indicate clickable item */
+    transition: transform 0.2s; /* Hover effect */
+}
+.product-grid img:hover {
+    transform: scale(1.05);  /* Slightly enlarge on hover */
+}
+
